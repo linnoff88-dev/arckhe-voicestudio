@@ -39,7 +39,7 @@ vi.mock('node:fs/promises', async (importOriginal) => {
 });
 
 const owner = vi.hoisted(() => {
-  const mainFrame = { url: 'app://voicestudio/index.html' };
+  const mainFrame = { url: 'app://arckhe-voicestudio/index.html' };
   const webContents = { mainFrame };
   return { webContents, isMaximized: () => false };
 });

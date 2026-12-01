@@ -408,7 +408,7 @@ describe('update IPC', () => {
     emit('update-downloaded', { version: '0.5.3', releaseNotes: null });
     const beforeInstall = vi.fn(async () => undefined);
     const webContents = {
-      mainFrame: { url: 'app://voicestudio/index.html' },
+      mainFrame: { url: 'app://arckhe-voicestudio/index.html' },
       send: vi.fn(),
     };
     const owner = { webContents, isDestroyed: () => false } as any;

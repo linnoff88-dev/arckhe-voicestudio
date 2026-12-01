@@ -89,7 +89,7 @@ The renderer never fetches `127.0.0.1:3900` directly (no CORS games). It calls
 app-relative `/api/...`:
 
 - dev — the renderer dev server proxies `/api` to the backend;
-- prod — the renderer is served from the privileged `app://voicestudio/`
+- prod — the renderer is served from the privileged `app://arckhe-voicestudio/`
   scheme and the main process proxies `/api/*` with `net.fetch`.
 
 ## Quality gates

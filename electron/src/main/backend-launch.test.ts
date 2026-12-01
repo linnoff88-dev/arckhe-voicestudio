@@ -241,7 +241,7 @@ it('ignores supervisor log lines when this launch printed nothing', async () => 
 
 it('tells the backend the dev renderer port so Sharing reports the real UI port', () => {
   expect(devRendererPort('http://localhost:3902')).toBe('3902');
-  expect(devRendererPort('app://voicestudio/index.html')).toBeNull();
+  expect(devRendererPort('app://arckhe-voicestudio/index.html')).toBeNull();
   expect(devRendererPort(undefined)).toBeNull();
   vi.stubEnv('OMNIVOICE_UI_PORT', '');
   vi.stubEnv('VOICESTUDIO_UI_PORT', '');

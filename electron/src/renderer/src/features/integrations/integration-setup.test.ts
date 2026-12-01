@@ -182,7 +182,7 @@ it('gives the API and container cards runnable snippets for the right endpoints 
   expect(text).not.toContain('Authorization');
 });
 it('keeps remote scheme, path prefix and credential placeholders without exporting secrets', () => {
-  const remote = 'https://gpu.example/voicestudio/';
+  const remote = 'https://gpu.example/arckhe-voicestudio/';
   const [http, stdio] = INTEGRATION_SETUPS['model-context-protocol'].blocks(remote)!;
   expect(http.text).toContain('Header: Authorization: Bearer $OMNIVOICE_API_KEY');
   expect(INTEGRATION_SETUPS['voicestudio-api'].blocks(remote)![0].hintKey).toBe(

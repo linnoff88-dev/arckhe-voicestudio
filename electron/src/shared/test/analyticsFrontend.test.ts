@@ -183,7 +183,7 @@ describe('initAnalyticsFromConsent — silence is not consent', () => {
 it('drops multiline error messages while preserving genuine stack frames', () => {
   const error = new Error('Failed\nPrivate transcript\nCustomer address');
   error.stack =
-    'Error: Failed\nPrivate transcript\nCustomer address\n    at render (app://voicestudio/assets/index.js:3:4)';
+    'Error: Failed\nPrivate transcript\nCustomer address\n    at render (app://arckhe-voicestudio/assets/index.js:3:4)';
   const safe = sanitizeException(error);
   expect(safe.stack).not.toContain('Private transcript');
   expect(safe.stack).not.toContain('Customer address');

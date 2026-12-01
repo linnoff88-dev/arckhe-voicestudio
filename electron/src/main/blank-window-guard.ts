@@ -6,7 +6,7 @@ const RETRY_BASE_MS = 6_000;
 const HEARTBEAT_MS = 30_000;
 const PROBE_TIMEOUT_MS = 4_000;
 const MAX_RELOADS = 3;
-export const BLANK_CACHE_REPAIR_URL = 'app://voicestudio/__renderer-cache-repair';
+export const BLANK_CACHE_REPAIR_URL = 'app://arckhe-voicestudio/__renderer-cache-repair';
 
 type FallbackCopy = { title: string; retry: string };
 

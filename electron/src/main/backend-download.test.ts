@@ -8,7 +8,7 @@ describe('native backend downloads', () => {
     expect(resolveBackendDownloadUrl('/api/audio/take.wav', backend)).toBe(
       'https://voicebox.example:3900/audio/take.wav',
     );
-    expect(resolveBackendDownloadUrl('app://voicestudio/api/personas/export/voice', backend)).toBe(
+    expect(resolveBackendDownloadUrl('app://arckhe-voicestudio/api/personas/export/voice', backend)).toBe(
       'https://voicebox.example:3900/personas/export/voice',
     );
   });

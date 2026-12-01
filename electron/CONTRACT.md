@@ -6,7 +6,7 @@ Renderer HTTP requests never call `http://127.0.0.1:3900` directly (CORS). They 
 app-relative `/api/...` paths:
 
 - dev: the electron-vite renderer dev server (port 3902) proxies `/api` → backend.
-- prod: the renderer is served from the privileged `app://voicestudio/` scheme
+- prod: the renderer is served from the privileged `app://arckhe-voicestudio/` scheme
   and main's `protocol.handle('app', …)` proxies `/api/*` to the backend with
   `net.fetch` (streaming bodies pass through; Range headers forwarded).
   So `API_BASE = '/api'` in the renderer, and `/api/audio/<file>` is a valid

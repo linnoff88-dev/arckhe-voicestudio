@@ -1,38 +1,34 @@
-ï»¿# VoiceStudio
+# VoiceStudio
 
-[![VoiceStudio ê¢â¬â sua voz local](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
+[![VoiceStudio — sua voz local](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-voicestudio/VoiceStudio/guia/)
 
-**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-## O que êÂ©
+## O que é
 
-O VoiceStudio êÂ© um programa gratuito e de cêÂ³digo aberto que faz no seu computador o que serviêÂ§os pagos como o ElevenLabs fazem na nuvem. Ele copia uma voz a partir de alguns segundos de gravaêÂ§êÂ£o, cria vozes novas a partir de uma descriêÂ§êÂ£o em texto, dubla vêÂ­deos e transcreve êÂ¡udio em 646 idiomas. Serve para quem produz vêÂ­deo, curso, podcast ou audiolivro e quer narraêÂ§êÂ£o sem pagar por minuto nem enviar o êÂ¡udio para fora. Precisa de um computador com uns 10 GB livres; com placa de vêÂ­deo NVIDIA fica bem mais rêÂ¡pido.
+O VoiceStudio é um programa gratuito e de código aberto que faz no seu computador o que serviços pagos como o ElevenLabs fazem na nuvem. Ele copia uma voz a partir de alguns segundos de gravação, cria vozes novas a partir de uma descrição em texto, dubla vídeos e transcreve áudio em 646 idiomas. Serve para quem produz vídeo, curso, podcast ou audiolivro e quer narração sem pagar por minuto nem enviar o áudio para fora. Precisa de um computador com uns 10 GB livres; com placa de vídeo NVIDIA fica bem mais rápido.
 
-## ê°Å¸ââ Guia de uso
+## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-voicestudio/VoiceStudio/guia/**
 
-ê°Å¸Å½Â¬ VêÂ­deo: https://www.youtube.com/shorts/RlPeasc5dUw
+🎬 Vídeo: https://www.youtube.com/shorts/RlPeasc5dUw
 
-## Origem e licenêÂ§a
+## Origem e licença
 
-Este repositêÂ³rio êÂ© um **espelho** de [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio), mantido pelo [ARCKHÉ AI](https://ARCKHÉ AI) com o guia em portuguêÂªs, inglêÂªs e espanhol. Todo o cêÂ³digo êÂ© do projeto original, sob a licenêÂ§a **AGPL-3.0** ([LICENSE](LICENSE), [LICENSE-NOTICE.md](LICENSE-NOTICE.md)). Os modelos de voz têÂªm licenêÂ§as prêÂ³prias. Clone vozes sêÂ³ com permissêÂ£o de quem fala.
+Este repositório é um **espelho** de [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio), mantido pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-voicestudio) com o guia em português, inglês e espanhol. Todo o código é do projeto original, sob a licença **AGPL-3.0** ([LICENSE](LICENSE), [LICENSE-NOTICE.md](LICENSE-NOTICE.md)). Os modelos de voz têm licenças próprias. Clone vozes só com permissão de quem fala.
 
-- README original (inglêÂªs): [README.upstream.md](README.upstream.md)
-- DocumentaêÂ§êÂ£o oficial: [docs/](docs/)
-- Para instalar a versêÂ£o mais recente, prefira o repositêÂ³rio original.
+- README original (inglês): [README.upstream.md](README.upstream.md)
+- Documentação oficial: [docs/](docs/)
+- Para instalar a versão mais recente, prefira o repositório original.
 
-## InstalaêÂ§êÂ£o rêÂ¡pida
+## Instalação rápida
 
 ```sh
 # macOS / Linux x86_64
 curl -fsSL https://voicestudio.sh/install | sh
 
-# cêÂ³digo-fonte (tambêÂ©m Linux ARM64)
+# código-fonte (também Linux ARM64)
 git clone https://github.com/linnoff88-dev/VoiceStudio.git
 cd VoiceStudio && bun install && bun run setup:api && bun run dev
 ```
-
----
-
-Projeto  - ARCKHÉe

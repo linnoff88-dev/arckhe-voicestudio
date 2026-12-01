@@ -1,6 +1,6 @@
 # VoiceStudio
 
-[![VoiceStudio — your voice, local](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![VoiceStudio — your voice, local](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-voicestudio/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ VoiceStudio is a free, open-source program that does on your own computer what p
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-voicestudio/guia/en/**
 
 🎬 Video: https://www.youtube.com/shorts/RlPeasc5dUw
 

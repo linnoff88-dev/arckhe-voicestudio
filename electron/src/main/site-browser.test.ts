@@ -21,7 +21,7 @@ vi.mock('electron', async () => {
   let id = 0;
   class Contents extends EventEmitter {
     id = ++id;
-    mainFrame = { url: 'app://voicestudio/index.html' };
+    mainFrame = { url: 'app://arckhe-voicestudio/index.html' };
     destroyed = false;
     navigationHistory = {
       canGoBack: vi.fn(() => true),
@@ -184,7 +184,7 @@ it('denies every browser IPC to remote content and subframes', () => {
     expect(() =>
       mocks.handlers.get(`site-browser:${name}`)!({
         sender: child.webContents,
-        senderFrame: { url: 'app://voicestudio/index.html' },
+        senderFrame: { url: 'app://arckhe-voicestudio/index.html' },
       }),
     ).toThrow('Untrusted browser request');
   }

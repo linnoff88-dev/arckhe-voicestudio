@@ -19,7 +19,7 @@ afterEach(async () => {
   if (directory) await rm(directory, { recursive: true, force: true });
 });
 it('compares full origins rather than URL prefixes', () => {
-  expect(isTrustedRenderer('app://voicestudio/index.html')).toBe(true);
+  expect(isTrustedRenderer('app://arckhe-voicestudio/index.html')).toBe(true);
   expect(isTrustedRenderer('http://localhost:3902/settings', 'http://localhost:3902')).toBe(true);
   for (const url of [
     'app://voicestudio.evil/index.html',

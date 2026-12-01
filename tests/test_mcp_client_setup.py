@@ -123,7 +123,7 @@ def test_standalone_server_authenticates_to_a_keyed_https_backend(monkeypatch):
     monkeypatch.setenv('OMNIVOICE_API_KEY', 'k' * 40)
     server = mcp_server.create_mcp_server()
     asyncio.run(server.call_tool('check_health', {}))
-    assert seen == [('https://gpu.example/voicestudio/health', 'Bearer ' + 'k' * 40)]
+    assert seen == [('https://gpu.example/arckhe-voicestudio/health', 'Bearer ' + 'k' * 40)]
 
 
 @pytest.mark.parametrize('backend_status', [200, 503])
@@ -160,9 +160,9 @@ def test_remote_compressed_speech_checks_backend_encoder_not_mcp_host(
     else:
         result = asyncio.run(server.call_tool('generate_speech', {'text': 'Hello', 'format': 'opus'}))
         assert json.loads(result[0][0].text)['audio_url'] == (
-            'https://gpu.example/voicestudio/audio/ab12cd34.opus'
+            'https://gpu.example/arckhe-voicestudio/audio/ab12cd34.opus'
         )
     assert seen == [
-        ('/voicestudio/generate', 'Bearer ' + 'k' * 40),
-        ('/voicestudio/audio/ab12cd34.opus', 'Bearer ' + 'k' * 40),
+        ('/arckhe-voicestudio/generate', 'Bearer ' + 'k' * 40),
+        ('/arckhe-voicestudio/audio/ab12cd34.opus', 'Bearer ' + 'k' * 40),
     ]
