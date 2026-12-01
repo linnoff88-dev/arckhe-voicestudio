@@ -86,13 +86,13 @@ try {
     } else {
         if (-not $vsVersion) {
             try {
-                $release = Invoke-RestMethod 'https://api.github.com/repos/debpalash/VoiceStudio/releases/latest'
+                $release = Invoke-RestMethod 'https://api.github.com/repos/debpalash/arckhe-VoiceStudio/releases/latest'
                 $vsVersion = $release.tag_name -replace '^v', ''
             } catch {
-                $response = Invoke-WebRequest -UseBasicParsing 'https://github.com/debpalash/VoiceStudio/releases/latest'
+                $response = Invoke-WebRequest -UseBasicParsing 'https://github.com/debpalash/arckhe-VoiceStudio/releases/latest'
                 # HttpWebResponse on Windows PowerShell 5.1, HttpResponseMessage on 7.
                 $uri = if ($response.BaseResponse.ResponseUri) { $response.BaseResponse.ResponseUri } else { $response.BaseResponse.RequestMessage.RequestUri }
-                if ([string]$uri -notmatch '^https://github\.com/debpalash/VoiceStudio/releases/tag/v([^/?#]+)$') { throw 'Could not resolve the latest release tag.' }
+                if ([string]$uri -notmatch '^https://github\.com/debpalash/arckhe-VoiceStudio/releases/tag/v([^/?#]+)$') { throw 'Could not resolve the latest release tag.' }
                 $vsVersion = $Matches[1]
             }
             Assert-Version $vsVersion
@@ -103,7 +103,7 @@ try {
     if ($onArm -and $mode -eq 'main') { $asset = "VoiceStudio-Electron-$vsVersion-win-arm64.exe" }
     $package = Join-Path $packageDir $asset
     if ($mode -eq 'binary') {
-        $base = "https://github.com/debpalash/VoiceStudio/releases/download/v$vsVersion"
+        $base = "https://github.com/debpalash/arckhe-VoiceStudio/releases/download/v$vsVersion"
         $downloaded = $false
         if ($onArm) {
             # Prefer the native ARM64 shell; releases that predate it (or whose

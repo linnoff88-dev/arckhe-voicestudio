@@ -7,7 +7,7 @@
   <p><strong>开源的声音克隆、声音设计、视频配音、语音听写、转录与有声书创作，支持 646 种语言。</strong></p>
   <p>
     <a href="https://voicestudio.sh/?utm_source=github&utm_medium=readme&utm_campaign=project">官网</a> ·
-    <a href="https://github.com/debpalash/VoiceStudio/releases/latest">下载</a> ·
+    <a href="https://github.com/debpalash/arckhe-voicestudio/releases/latest">下载</a> ·
     <a href="#开始使用">开始使用</a> ·
     <a href="#文档">文档</a> ·
     <a href="https://discord.gg/bzQavDfVV9">Discord</a> ·
@@ -15,8 +15,8 @@
     <a href="README_JA.md">日本語</a>
   </p>
   <p>
-    <a href="https://github.com/debpalash/VoiceStudio/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/debpalash/VoiceStudio/ci.yml?branch=main" alt="CI" /></a>
-    <a href="https://github.com/debpalash/VoiceStudio/releases/latest"><img src="https://img.shields.io/github/v/release/debpalash/VoiceStudio" alt="最新版本" /></a>
+    <a href="https://github.com/debpalash/arckhe-voicestudio/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/debpalash/arckhe-voicestudio/ci.yml?branch=main" alt="CI" /></a>
+    <a href="https://github.com/debpalash/arckhe-voicestudio/releases/latest"><img src="https://img.shields.io/github/v/release/debpalash/VoiceStudio" alt="最新版本" /></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-blue" alt="AGPL-3.0" /></a>
   </p>
 </div>
@@ -77,7 +77,7 @@ curl -fsSL https://voicestudio.sh/install | sh -s -- --uninstall
 安装程序会保留你的设置、项目和模型。旧版本必须包含 Electron 包；
 它绝不会回退到已归档的 Tauri 构建。
 
-从 [Releases](https://github.com/debpalash/VoiceStudio/releases/latest) 下载，然后阅读对应平台的安装指南：
+从 [Releases](https://github.com/debpalash/arckhe-voicestudio/releases/latest) 下载，然后阅读对应平台的安装指南：
 
 **[macOS](docs/install/macos.md) · [Windows](docs/install/windows.md) · [Linux](docs/install/linux.md) · [Docker](docs/install/docker.md)**
 
@@ -89,7 +89,7 @@ curl -fsSL https://voicestudio.sh/install | sh -s -- --uninstall
 
 ```text
 Install the VoiceStudio Electron app on this device and verify it works, following
-https://github.com/debpalash/VoiceStudio/blob/main/docs/install/agent.md
+https://github.com/debpalash/arckhe-voicestudio/blob/main/docs/install/agent.md
 ```
 
 [智能体安装指南](docs/install/agent.md)涵盖硬件检测、复用现有数据、下载模型前先征得同意，以及一次测试生成。支持技能的智能体也可以运行 `npx skills add debpalash/VoiceStudio`。

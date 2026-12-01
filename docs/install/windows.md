@@ -17,7 +17,7 @@ launch; no toolchain is needed for the installer.
 ## Install
 
 Download the installer matching your PC from the
-[Releases page](https://github.com/debpalash/VoiceStudio/releases/latest):
+[Releases page](https://github.com/debpalash/arckhe-voicestudio/releases/latest):
 
 | PC | Installer |
 |---|---|
@@ -203,8 +203,8 @@ The OOM this section describes is Windows-specific, but the toggle itself works
 on **every** platform — it used to be greyed out elsewhere, which left Linux and
 macOS users with no way to switch off a `torch.compile` that was breaking their
 engine. Tracking issues:
-[#65](https://github.com/debpalash/VoiceStudio/issues/65) (this OOM) and
-[#2135](https://github.com/debpalash/VoiceStudio/issues/2135) (the same toggle
+[#65](https://github.com/debpalash/arckhe-voicestudio/issues/65) (this OOM) and
+[#2135](https://github.com/debpalash/arckhe-voicestudio/issues/2135) (the same toggle
 on Linux/CUDA).
 
 ## Hugging Face token (optional but recommended)

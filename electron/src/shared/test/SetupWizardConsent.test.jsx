@@ -72,7 +72,7 @@ describe('SetupWizard analytics consent step', () => {
     });
     render(withI18n(<SetupWizard onReady={() => {}} />));
     // The stepper rail gains the consent stage.
-    expect(await screen.findByText(/Improve VoiceStudio/i)).toBeInTheDocument();
+    expect(await screen.findByText(/Improve arckhe-VoiceStudio/i)).toBeInTheDocument();
 
     await advancePastModels();
     // The title renders exactly once (the card's own heading) — the masthead
@@ -90,7 +90,7 @@ describe('SetupWizard analytics consent step', () => {
       opted_in: false,
     });
     render(withI18n(<SetupWizard onReady={() => {}} />));
-    await screen.findByText(/Improve VoiceStudio/i);
+    await screen.findByText(/Improve arckhe-VoiceStudio/i);
     await advancePastModels();
 
     fireEvent.click(await screen.findByTestId('analytics-consent-yes'));
@@ -115,7 +115,7 @@ describe('SetupWizard analytics consent step', () => {
       opted_in: false,
     });
     render(withI18n(<SetupWizard onReady={() => {}} />));
-    await screen.findByText(/Improve VoiceStudio/i);
+    await screen.findByText(/Improve arckhe-VoiceStudio/i);
     await advancePastModels();
 
     fireEvent.click(await screen.findByTestId('analytics-consent-no'));

@@ -5,7 +5,7 @@ Every folder has a single job. Every file at the root earns its place.
 ## Layout
 
 ```
-VoiceStudio/
+arckhe-voicestudio/
 │
 ├── README.md / README_CN.md / README_JA.md ⟵ user-facing overview (English / Chinese / Japanese)
 ├── CHANGELOG.md                 ⟵ release history; Electron releases use the tagged section
@@ -205,7 +205,7 @@ Removed in the 2026-07-12 cleanup pass (all preserved in git history):
 The current flat layout works fine for the current size. If the project grows to include additional apps (a mobile companion, a plugin SDK, multiple backends), migrate to a Turborepo-style monorepo:
 
 ```
-VoiceStudio/
+arckhe-voicestudio/
 ├── apps/
 │   ├── api/                 ← was backend/
 │   └── desktop/             ← was electron/ (desktop + browser UI)

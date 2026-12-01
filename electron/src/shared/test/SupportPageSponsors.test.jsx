@@ -44,7 +44,7 @@ describe('SupportPage — Sponsors', () => {
   it('renders the outlined "be the first" placeholder when the roster is empty', async () => {
     renderSupport();
     expect(await screen.findByTestId('sponsors-empty')).toBeInTheDocument();
-    expect(screen.getByText(/Be the first to sponsor VoiceStudio/i)).toBeInTheDocument();
+    expect(screen.getByText(/Be the first to sponsor arckhe-VoiceStudio/i)).toBeInTheDocument();
     expect(screen.getByText(/Your logo here/i)).toBeInTheDocument();
   });
 

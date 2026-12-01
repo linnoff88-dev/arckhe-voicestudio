@@ -7,12 +7,12 @@ cloning, and cARCKHÉtic video dubbing — fully local, with no cloud API keys o
 [![Docker Pulls](https://img.shields.io/docker/pulls/palashdeb/omnivoice-studio?logo=docker&color=2496ED)](https://hub.docker.com/r/palashdeb/omnivoice-studio)
 [![Image Size](https://img.shields.io/docker/image-size/palashdeb/omnivoice-studio/latest?logo=docker&label=image%20size)](https://hub.docker.com/r/palashdeb/omnivoice-studio/tags)
 [![GitHub Stars](https://img.shields.io/github/stars/debpalash/VoiceStudio?logo=github&color=f59e0b)](https://github.com/debpalash/VoiceStudio)
-[![License](https://img.shields.io/badge/license-AGPL--3.0-blue)](https://github.com/debpalash/VoiceStudio/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-blue)](https://github.com/debpalash/arckhe-voicestudio/blob/main/LICENSE)
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/bzQavDfVV9)
 
 [![debpalash/VoiceStudio on Trendshift](https://trendshift.io/api/badge/trendshift/repositories/28176/daily?language=Python)](https://trendshift.io/repositories/28176?utm_source=trendshift-badge&utm_medium=badge&utm_campaign=badge-trendshift-28176)
 
-![VoiceStudio — the open-source ElevenLabs alternative](https://raw.githubusercontent.com/debpalash/VoiceStudio/main/.github/assets/social-preview.png)
+![VoiceStudio — the open-source ElevenLabs alternative](https://raw.githubusercontent.com/debpalash/arckhe-voicestudio/main/.github/assets/social-preview.png)
 
 VoiceStudio runs entirely on your own hardware (CUDA / ROCm / CPU
 auto-detect). Nothing leaves the machine without your explicit yes: product
@@ -25,11 +25,11 @@ the UI in a browser.
 
 **Architecture:** published images are **`linux/amd64` only**; there is no
 native ARM64 image. On Apple Silicon, use the
-[native macOS app](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/macos.md)
+[native macOS app](https://github.com/debpalash/arckhe-voicestudio/blob/main/docs/install/macos.md)
 for Apple GPU acceleration; the Linux container cannot access the Mac's Apple
 GPU through MPS or MLX. Other ARM64 hosts need an AMD64 server or CPU emulation,
 which can be much slower. See the
-[architecture requirements](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/docker.md#architecture)
+[architecture requirements](https://github.com/debpalash/arckhe-voicestudio/blob/main/docs/install/docker.md#architecture)
 before pulling an image.
 
 > The desktop app's auto-updater is **desktop-only** and does not apply to this
@@ -43,11 +43,11 @@ the entire pipeline runs on CPU, just slower. Pull size: ~5 GB compressed
 
 ## See it in action
 
-![Switching TTS engines from the VoiceStudio status bar](https://raw.githubusercontent.com/debpalash/VoiceStudio/main/docs/media/0.5.0/quick-switch.gif)
+![Switching TTS engines from the VoiceStudio status bar](https://raw.githubusercontent.com/debpalash/arckhe-voicestudio/main/docs/media/0.5.0/quick-switch.gif)
 
 | Model catalogue | Save a gallery voice |
 |---|---|
-| ![VoiceStudio Model Catalogue](https://raw.githubusercontent.com/debpalash/VoiceStudio/main/docs/media/0.5.0/catalogue.png) | ![Saving a gallery voice as a local profile](https://raw.githubusercontent.com/debpalash/VoiceStudio/main/docs/media/0.5.0/gallery-save.png) |
+| ![VoiceStudio Model Catalogue](https://raw.githubusercontent.com/debpalash/arckhe-voicestudio/main/docs/media/0.5.0/catalogue.png) | ![Saving a gallery voice as a local profile](https://raw.githubusercontent.com/debpalash/arckhe-voicestudio/main/docs/media/0.5.0/gallery-save.png) |
 
 ---
 
@@ -105,10 +105,10 @@ docker run -d --name omnivoice \
 Podman users: same two `--device` flags (Quadlet: `AddDevice=/dev/kfd` +
 `AddDevice=/dev/dri`). On RDNA3 consumer cards (RX 7900 XTX/XT), add
 `-e HSA_OVERRIDE_GFX_VERSION=11.0.0` if the GPU isn't detected — details in
-the [Docker install guide](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/docker.md).
+the [Docker install guide](https://github.com/debpalash/arckhe-voicestudio/blob/main/docs/install/docker.md).
 
 There's also a Compose file in the repo with `cpu` / `gpu` / `rocm` profiles;
-see the [Docker install guide](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/docker.md).
+see the [Docker install guide](https://github.com/debpalash/arckhe-voicestudio/blob/main/docs/install/docker.md).
 
 ---
 
@@ -129,7 +129,7 @@ Release tags are published only when the GitHub Release is published.
 Preview builds always come from `main` and never version-sort below `:stable`,
 so upgrades flow naturally. The same images and tags
 are mirrored on GHCR at
-[`ghcr.io/debpalash/voicestudio`](https://github.com/debpalash/VoiceStudio/pkgs/container/voicestudio).
+[`ghcr.io/debpalash/voicestudio`](https://github.com/debpalash/arckhe-voicestudio/pkgs/container/voicestudio).
 The former `ghcr.io/debpalash/omnivoice-studio` path remains a compatible alias.
 
 ---
@@ -187,7 +187,7 @@ adds there are root-owned).
   `OMNIVOICE_API_KEY` and pass the same key through the browser's login prompt.
   A six-digit share PIN is also available for casual LAN access, but it does
   not authorize administration or dictation; see the
-  [API authentication guide](https://github.com/debpalash/VoiceStudio/blob/main/docs/api-auth.md).
+  [API authentication guide](https://github.com/debpalash/arckhe-voicestudio/blob/main/docs/api-auth.md).
 
 > **Security:** Loopback-only publishing is the safe default. Before exposing
 > VoiceStudio on a trusted LAN, configure `OMNIVOICE_API_KEY`. On any untrusted
@@ -200,8 +200,8 @@ adds there are root-owned).
 ## Links
 
 - **Source & full install docs:** <https://github.com/debpalash/VoiceStudio>
-- **Docker guide:** <https://github.com/debpalash/VoiceStudio/blob/main/docs/install/docker.md>
-- **Troubleshooting:** <https://github.com/debpalash/VoiceStudio/blob/main/docs/install/troubleshooting.md>
+- **Docker guide:** <https://github.com/debpalash/arckhe-voicestudio/blob/main/docs/install/docker.md>
+- **Troubleshooting:** <https://github.com/debpalash/arckhe-voicestudio/blob/main/docs/install/troubleshooting.md>
 - **Community / support:** [Discord](https://discord.gg/bzQavDfVV9)
 
 VoiceStudio is in active beta and licensed under AGPL-3.0.

@@ -196,7 +196,7 @@ if [ "$MODE" = main ]; then
     valid_version "$VS_VERSION" || die 'Invalid version in source checkout.'
     PACKAGE_DIR="$WORK/source/electron/release"
 else
-    RELEASES=https://github.com/debpalash/VoiceStudio/releases
+    RELEASES=https://github.com/debpalash/arckhe-VoiceStudio/releases
     if [ -z "$VS_VERSION" ]; then
         # latest.json is the frozen Tauri feed. Resolve the release tag instead.
         URL=$(curl --proto '=https' --proto-redir '=https' --connect-timeout 30 --max-time 60 -fLsS --retry 3 -o /dev/null -w '%{url_effective}' "$RELEASES/latest")

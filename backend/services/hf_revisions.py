@@ -67,7 +67,7 @@ def installed_revision(repo_id: str, cache_dir: str) -> str:
     curated_revision = revision_for(repo_id)
     repo_dir = _repo_dir(repo_id, cache_dir)
     # New installs write the first marker. ``refs/main`` preserves the commit
-    # resolved by older VoiceStudio/huggingface_hub installs, so upgrades repair
+    # resolved by older arckhe-voicestudio/huggingface_hub installs, so upgrades repair
     # the bytes the user actually installed rather than silently changing them.
     for marker in (repo_dir / "voicestudio-revision", repo_dir / "refs" / "main"):
         try:

@@ -35,7 +35,7 @@ function Invoke-WebRequest($Uri, $OutFile, [switch]$UseBasicParsing) {
     $script:urls.Add($Uri)
     if ($script:noArmAsset -and $Uri -like '*win-arm64*') { throw '404 Not Found' }
     if ($Uri.EndsWith('/latest')) {
-        $target = [uri]'https://github.com/debpalash/VoiceStudio/releases/tag/v1.2.3'
+        $target = [uri]'https://github.com/debpalash/arckhe-VoiceStudio/releases/tag/v1.2.3'
         if ($script:legacyResponse) { return @{ BaseResponse = @{ ResponseUri = $target } } }
         return @{ BaseResponse = @{ RequestMessage = @{ RequestUri = $target } } }
     }

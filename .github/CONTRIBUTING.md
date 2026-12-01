@@ -7,8 +7,8 @@ Thanks for your interest in improving VoiceStudio! This guide covers everything 
 | | |
 |---|---|
 | 💬 **Chat** | [Discord](https://discord.gg/bzQavDfVV9) |
-| 🐛 **Bugs** | [GitHub Issues](https://github.com/debpalash/VoiceStudio/issues) |
-| 🏷️ **Good First Issues** | [Filtered list](https://github.com/debpalash/VoiceStudio/labels/good%20first%20issue) |
+| 🐛 **Bugs** | [GitHub Issues](https://github.com/debpalash/arckhe-voicestudio/issues) |
+| 🏷️ **Good First Issues** | [Filtered list](https://github.com/debpalash/arckhe-voicestudio/labels/good%20first%20issue) |
 | 📋 **Roadmap** | [docs/ROADMAP.md](../docs/ROADMAP.md) |
 
 ---
@@ -104,7 +104,7 @@ modules and native helpers used by Electron remain maintained.
 ## Project Structure
 
 ```
-VoiceStudio/
+arckhe-voicestudio/
 ├── backend/                 # Python FastAPI server
 │   ├── api/                 # Route handlers
 │   ├── core/                # Config, prefs, constants
@@ -130,7 +130,7 @@ VoiceStudio/
 
 ### Bug Reports
 
-Open an [issue](https://github.com/debpalash/VoiceStudio/issues/new) with:
+Open an [issue](https://github.com/debpalash/arckhe-voicestudio/issues/new) with:
 
 1. **What happened** vs **what you expected**
 2. **Steps to reproduce**
@@ -416,7 +416,7 @@ I have read the VoiceStudio CLA 1.0 and I hereby sign it.
 The signature covers your earlier and future contributions, and the check
 turns green on its own. If a maintainer folds your pull request into another
 one, you sign once there too. Contributed before and have no open pull request? Post
-the same line on the [issue labelled `cla`](https://github.com/debpalash/VoiceStudio/issues?q=label%3Acla). If it lists a commit it cannot link to a GitHub
+the same line on the [issue labelled `cla`](https://github.com/debpalash/arckhe-voicestudio/issues?q=label%3Acla). If it lists a commit it cannot link to a GitHub
 account, either add that commit email to your account (Settings → Emails), or
 rewrite the commits with an email that is on it (`git commit --amend
 --reset-author`, or an interactive rebase) and push again. Comment `recheck` to
@@ -430,7 +430,7 @@ replace the CLA.
 ## Need Help?
 
 - **Stuck on setup?** Ask in [Discord #help](https://discord.gg/bzQavDfVV9)
-- **Not sure where to start?** Check [good first issues](https://github.com/debpalash/VoiceStudio/labels/good%20first%20issue)
-- **Want to discuss a big change?** Open a [discussion](https://github.com/debpalash/VoiceStudio/discussions) or Discord thread before coding
+- **Not sure where to start?** Check [good first issues](https://github.com/debpalash/arckhe-voicestudio/labels/good%20first%20issue)
+- **Want to discuss a big change?** Open a [discussion](https://github.com/debpalash/arckhe-voicestudio/discussions) or Discord thread before coding
 
 Thank you for contributing! 🎙️

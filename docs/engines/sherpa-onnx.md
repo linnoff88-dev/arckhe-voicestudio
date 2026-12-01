@@ -38,7 +38,7 @@ no bundled default model, so the engine reports unavailable — with the
 reason — until `OMNIVOICE_SHERPA_MODEL` points at a valid directory. (Before
 this gate, selecting the engine unconfigured produced a failure mislabeled
 as out-of-memory —
-[#919](https://github.com/debpalash/VoiceStudio/issues/919).)
+[#919](https://github.com/debpalash/arckhe-voicestudio/issues/919).)
 
 ## Configuration
 

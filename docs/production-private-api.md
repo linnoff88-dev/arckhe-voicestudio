@@ -66,7 +66,7 @@ If a reverse proxy is used:
 - set its read timeout above VoiceStudio's generation timeout;
 - discard client-supplied `Forwarded` and `X-Forwarded-*` headers, then set
   forwarding headers from the proxy's observed connection;
-- configure VoiceStudio/Uvicorn to trust forwarding headers only from that
+- configure arckhe-voicestudio/Uvicorn to trust forwarding headers only from that
   proxy's exact address. Never make authorization decisions from an untrusted
   forwarded address: a same-host proxy otherwise lets a remote caller appear
   loopback-local and bypass the key gate;

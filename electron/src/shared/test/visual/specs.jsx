@@ -66,7 +66,7 @@ const RESET_SCAN = [
   { key: 'history', paths: [], size_bytes: 0, exists: true, shared: false, needs_restart: false },
   {
     key: 'settings',
-    paths: ['~/…/VoiceStudio/prefs.json'],
+    paths: ['~/…/arckhe-VoiceStudio/prefs.json'],
     size_bytes: 4096,
     exists: true,
     shared: false,
@@ -74,7 +74,7 @@ const RESET_SCAN = [
   },
   {
     key: 'content',
-    paths: ['~/…/VoiceStudio/voices'],
+    paths: ['~/…/arckhe-VoiceStudio/voices'],
     size_bytes: 5.4 * 1024 ** 3,
     exists: true,
     shared: false,
@@ -82,7 +82,7 @@ const RESET_SCAN = [
   },
   {
     key: 'engines',
-    paths: ['~/…/VoiceStudio/engines'],
+    paths: ['~/…/arckhe-VoiceStudio/engines'],
     size_bytes: 2.3 * 1024 ** 3,
     exists: true,
     shared: false,
@@ -90,7 +90,7 @@ const RESET_SCAN = [
   },
   {
     key: 'tools',
-    paths: ['~/…/VoiceStudio/media_tools'],
+    paths: ['~/…/arckhe-VoiceStudio/media_tools'],
     size_bytes: 96 * 1024 ** 2,
     exists: true,
     shared: false,
@@ -106,7 +106,7 @@ const RESET_SCAN = [
   },
   {
     key: 'caches',
-    paths: ['~/…/VoiceStudio/gallery_cache'],
+    paths: ['~/…/arckhe-VoiceStudio/gallery_cache'],
     size_bytes: 11 * 1024 ** 2,
     exists: true,
     shared: false,
@@ -114,7 +114,7 @@ const RESET_SCAN = [
   },
   {
     key: 'logs',
-    paths: ['~/…/VoiceStudio/omnivoice.log'],
+    paths: ['~/…/arckhe-VoiceStudio/omnivoice.log'],
     size_bytes: 820,
     exists: true,
     shared: false,

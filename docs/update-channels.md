@@ -28,7 +28,7 @@ has finished and current drafts are flushed.
 
 There are **no accounts or updater telemetry**. A check fetches one small
 platform/architecture-specific manifest from
-`github.com/debpalash/VoiceStudio/releases/latest/download/`; it carries the
+`github.com/debpalash/arckhe-voicestudio/releases/latest/download/`; it carries the
 package's SHA-512 checksum, and the app rejects a package that fails it. On
 Linux the in-app updater uses the AppImage; update a `.deb` installation by
 installing the newer `.deb`. Source checkouts do not self-update.

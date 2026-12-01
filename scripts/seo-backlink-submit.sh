@@ -8,7 +8,7 @@ set -euo pipefail
 SITE_URL="https://github.com/debpalash/VoiceStudio"
 SITE_NAME="VoiceStudio"
 SITE_DESC="Open-source ElevenLabs alternative — cARCKHÉtic audio dubbing, voice cloning & TTS in 646 languages, runs 100% locally"
-RSS_URL="https://github.com/debpalash/VoiceStudio/releases.atom"
+RSS_URL="https://github.com/debpalash/arckhe-VoiceStudio/releases.atom"
 
 GREEN='\033[0;32m'
 YELLOW='\033[1;33m'
@@ -246,7 +246,7 @@ echo "${YELLOW}━━━ 12. WHOIS & Domain Lookup Caches ━━━${NC}"
 submit "W3Techs"                     "https://w3techs.com/sites/info/github.com"
 submit "BuiltWith"                   "https://builtwith.com/debpalash.github.io"
 submit "Netcraft Site Report"        "https://sitereport.netcraft.com/?url=${ENCODED_URL}"
-submit "SimilarWeb"                  "https://www.similarweb.com/website/github.com/debpalash/VoiceStudio/"
+submit "SimilarWeb"                  "https://www.similarweb.com/website/github.com/debpalash/arckhe-VoiceStudio/"
 submit "Wappalyzer"                  "https://www.wappalyzer.com/lookup/${SITE_URL}/"
 submit "SecurityHeaders"             "https://securityheaders.com/?q=${ENCODED_URL}&followRedirects=on"
 submit "Mozilla Observatory"         "https://observatory.mozilla.org/analyze/${SITE_URL}"
@@ -257,13 +257,13 @@ echo ""
 echo "${YELLOW}━━━ 13. Additional Pages to Index ━━━${NC}"
 PAGES=(
   "https://github.com/debpalash/VoiceStudio"
-  "https://github.com/debpalash/VoiceStudio/releases"
-  "https://github.com/debpalash/VoiceStudio/wiki"
-  "https://github.com/debpalash/VoiceStudio/issues"
-  "https://github.com/debpalash/VoiceStudio/pulls"
-  "https://github.com/debpalash/VoiceStudio/blob/main/README.md"
-  "https://github.com/debpalash/VoiceStudio/blob/main/ROADMAP.md"
-  "https://github.com/debpalash/VoiceStudio/releases/tag/v0.2.4"
+  "https://github.com/debpalash/arckhe-VoiceStudio/releases"
+  "https://github.com/debpalash/arckhe-VoiceStudio/wiki"
+  "https://github.com/debpalash/arckhe-VoiceStudio/issues"
+  "https://github.com/debpalash/arckhe-VoiceStudio/pulls"
+  "https://github.com/debpalash/arckhe-VoiceStudio/blob/main/README.md"
+  "https://github.com/debpalash/arckhe-VoiceStudio/blob/main/ROADMAP.md"
+  "https://github.com/debpalash/arckhe-VoiceStudio/releases/tag/v0.2.4"
 )
 for page in "${PAGES[@]}"; do
   EPAGE=$(python3 -c "import urllib.parse; print(urllib.parse.quote('$page', safe=''))")

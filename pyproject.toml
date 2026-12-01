@@ -259,8 +259,8 @@ omnivoice-dub = "omnivoice.cli.dub:main"
 [project.urls]
 Homepage = "https://github.com/debpalash/VoiceStudio"
 Repository = "https://github.com/debpalash/VoiceStudio"
-Documentation = "https://github.com/debpalash/VoiceStudio/tree/main/docs"
-"Bug Tracker" = "https://github.com/debpalash/VoiceStudio/issues"
+Documentation = "https://github.com/debpalash/arckhe-VoiceStudio/tree/main/docs"
+"Bug Tracker" = "https://github.com/debpalash/arckhe-VoiceStudio/issues"
 "Upstream TTS Model" = "https://github.com/k2-fsa/OmniVoice"
 
 [tool.uv.sources]

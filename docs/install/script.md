@@ -3,7 +3,7 @@
 The shell installer supports macOS (Apple Silicon and Intel) and Linux x64.
 On Windows, download the `VoiceStudio-Electron-…-win-x64.exe` installer (or
 `…-win-arm64.exe` on a Snapdragon/ARM PC) from
-[Releases](https://github.com/debpalash/VoiceStudio/releases).
+[Releases](https://github.com/debpalash/arckhe-voicestudio/releases).
 
 Or use PowerShell (the endpoint detects PowerShell's user agent):
 

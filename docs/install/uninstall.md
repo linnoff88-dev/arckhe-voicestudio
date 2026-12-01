@@ -119,8 +119,8 @@ Four kinds of data, in up to four locations:
 
 ```
 ~/Library/Application Support/OmniVoice/      ← app data (voices, projects, omnivoice.db, outputs, omnivoice.log)
-~/Library/Application Support/VoiceStudio/    ← app folder + the managed Python env (runtime/project/.venv)
-~/Library/Logs/VoiceStudio/                   ← desktop-shell logs
+~/Library/Application Support/arckhe-voicestudio/    ← app folder + the managed Python env (runtime/project/.venv)
+~/Library/Logs/arckhe-voicestudio/                   ← desktop-shell logs
 ~/Library/Caches/voicestudio-electron-updater/ ← downloaded updates
 ~/.config/omnivoice/                          ← saved env file (cache location, HF token)
 ~/.cache/huggingface/                         ← model weights (shared HF cache — see caveat)
@@ -130,7 +130,7 @@ Four kinds of data, in up to four locations:
 
 ```
 ~/.omnivoice/                                 ← app data (voices, projects, omnivoice.db, outputs, omnivoice.log)
-~/.config/VoiceStudio/                        ← app folder, desktop logs, AND the managed Python env (runtime/project/.venv)
+~/.config/arckhe-voicestudio/                        ← app folder, desktop logs, AND the managed Python env (runtime/project/.venv)
 ~/.cache/voicestudio-electron-updater/        ← downloaded updates
 ~/.config/omnivoice/                          ← saved env file (cache location, HF token)
 ~/.cache/huggingface/                         ← model weights (shared HF cache — see caveat)
@@ -156,7 +156,7 @@ the script removes them too:
 ```
 macOS:   ~/Library/Application Support/com.debpalash.omnivoice-studio/, ~/Library/Logs/OmniVoice/,
          ~/Library/Logs/com.debpalash.omnivoice-studio/
-Linux:   ~/.local/share/com.debpalash.omnivoice-studio/, ~/.local/state/VoiceStudio/
+Linux:   ~/.local/share/com.debpalash.omnivoice-studio/, ~/.local/state/arckhe-voicestudio/
 Windows: %LOCALAPPDATA%\com.debpalash.omnivoice-studio\, %LOCALAPPDATA%\OmniVoice\Logs\
 ```
 

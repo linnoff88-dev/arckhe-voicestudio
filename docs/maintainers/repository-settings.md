@@ -93,7 +93,7 @@ statuses count whichever token the trusted workflows use. `strict_required_statu
 to date with `main` before merging.
 
 ```bash
-gh api --method POST repos/debpalash/VoiceStudio/rulesets --input - <<'JSON'
+gh api --method POST repos/debpalash/arckhe-voicestudio/rulesets --input - <<'JSON'
 {
   "name": "main",
   "target": "branch",
@@ -156,7 +156,7 @@ does not restrict updates or require checks, so the workflow can keep committing
 You can create the ruleset before the branch exists.
 
 ```bash
-gh api --method POST repos/debpalash/VoiceStudio/rulesets --input - <<'JSON'
+gh api --method POST repos/debpalash/arckhe-voicestudio/rulesets --input - <<'JSON'
 {
   "name": "cla-signatures",
   "target": "branch",
@@ -171,7 +171,7 @@ gh api --method POST repos/debpalash/VoiceStudio/rulesets --input - <<'JSON'
 JSON
 ```
 
-Check both rulesets with `gh api repos/debpalash/VoiceStudio/rulesets`.
+Check both rulesets with `gh api repos/debpalash/arckhe-voicestudio/rulesets`.
 
 ## Secret scanning and push protection
 
@@ -199,7 +199,7 @@ and that link only works while this setting is on.
 UI: **Settings → Code security → Private vulnerability reporting → Enable**.
 
 ```bash
-gh api --method PUT repos/debpalash/VoiceStudio/private-vulnerability-reporting
+gh api --method PUT repos/debpalash/arckhe-voicestudio/private-vulnerability-reporting
 ```
 
 ## Dependabot alerts
@@ -209,7 +209,7 @@ turns on security alerts. Version updates for GitHub Actions are configured
 separately in `.github/dependabot.yml`.
 
 ```bash
-gh api --method PUT repos/debpalash/VoiceStudio/vulnerability-alerts
+gh api --method PUT repos/debpalash/arckhe-voicestudio/vulnerability-alerts
 ```
 
 ## Maintainer commit email

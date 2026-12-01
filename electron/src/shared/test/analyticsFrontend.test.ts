@@ -84,13 +84,13 @@ describe('sanitizeException — error tracking keeps frames, not user data', () 
     );
     failure.stack = [
       failure.message,
-      '    at render (/home/pal/github/VoiceStudio/electron/src/app.tsx:12:3)',
+      '    at render (/home/pal/github/arckhe-VoiceStudio/electron/src/app.tsx:12:3)',
       '    at extension (chrome-extension://private/content.js:2:1)',
     ].join('\n');
     const clean = sanitizeException(failure);
     expect(clean.name).toBe('TypeError');
     expect(clean.message).toBe('VoiceStudio renderer error');
-    expect(clean.stack).toContain('~/github/VoiceStudio/electron/src/app.tsx:12:3');
+    expect(clean.stack).toContain('~/github/arckhe-VoiceStudio/electron/src/app.tsx:12:3');
     expect(clean.stack).not.toContain('Private script');
     expect(clean.stack).not.toContain('/home/pal');
     expect(clean.stack).not.toContain('sk-');

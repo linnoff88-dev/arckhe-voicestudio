@@ -7,7 +7,7 @@
   <p><strong>646 言語に対応した、オープンソースの音声クローン・ボイスデザイン・動画吹き替え・音声入力・文字起こし・オーディオブック制作ツール。</strong></p>
   <p>
     <a href="https://voicestudio.sh/?utm_source=github&utm_medium=readme&utm_campaign=project">ウェブサイト</a> ·
-    <a href="https://github.com/debpalash/VoiceStudio/releases/latest">ダウンロード</a> ·
+    <a href="https://github.com/debpalash/arckhe-voicestudio/releases/latest">ダウンロード</a> ·
     <a href="#はじめに">はじめに</a> ·
     <a href="#ドキュメント">ドキュメント</a> ·
     <a href="https://discord.gg/bzQavDfVV9">Discord</a> ·
@@ -15,8 +15,8 @@
     <a href="README_CN.md">简体中文</a>
   </p>
   <p>
-    <a href="https://github.com/debpalash/VoiceStudio/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/debpalash/VoiceStudio/ci.yml?branch=main" alt="CI" /></a>
-    <a href="https://github.com/debpalash/VoiceStudio/releases/latest"><img src="https://img.shields.io/github/v/release/debpalash/VoiceStudio" alt="最新リリース" /></a>
+    <a href="https://github.com/debpalash/arckhe-voicestudio/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/debpalash/arckhe-voicestudio/ci.yml?branch=main" alt="CI" /></a>
+    <a href="https://github.com/debpalash/arckhe-voicestudio/releases/latest"><img src="https://img.shields.io/github/v/release/debpalash/VoiceStudio" alt="最新リリース" /></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-AGPL--3.0-blue" alt="AGPL-3.0" /></a>
   </p>
 </div>
@@ -78,7 +78,7 @@ Node.js 22 以上、Bun、Rust/Cargo、および各プラットフォームの�
 インストーラーは設定、プロジェクト、モデルを保持します。旧バージョンを指定する場合は
 Electron パッケージを含んでいる必要があり、アーカイブ済みの Tauri ビルドにフォールバックすることはありません。
 
-[Releases](https://github.com/debpalash/VoiceStudio/releases/latest) からダウンロードし、お使いのプラットフォームのガイドに従ってください：
+[Releases](https://github.com/debpalash/arckhe-voicestudio/releases/latest) からダウンロードし、お使いのプラットフォームのガイドに従ってください：
 
 **[macOS](docs/install/macos.md) · [Windows](docs/install/windows.md) · [Linux](docs/install/linux.md) · [Docker](docs/install/docker.md)**
 
@@ -90,7 +90,7 @@ Electron パッケージを含んでいる必要があり、アーカイブ済�
 
 ```text
 Install the VoiceStudio Electron app on this device and verify it works, following
-https://github.com/debpalash/VoiceStudio/blob/main/docs/install/agent.md
+https://github.com/debpalash/arckhe-voicestudio/blob/main/docs/install/agent.md
 ```
 
 [エージェントガイド](docs/install/agent.md)では、ハードウェアの検出、既存データの再利用、

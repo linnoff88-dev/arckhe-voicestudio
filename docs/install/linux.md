@@ -24,7 +24,7 @@ override them or update yt-dlp.
 <a id="install-appimage"></a>
 
 Download a package from the
-[Releases page](https://github.com/debpalash/VoiceStudio/releases/latest):
+[Releases page](https://github.com/debpalash/arckhe-voicestudio/releases/latest):
 
 | Package | File |
 |---|---|
@@ -330,7 +330,7 @@ Notes:
 - ZLUDA (CUDA-on-ROCm translation) can work but is unsupported here — prefer a
   native ROCm wheel.
 
-Tracking issue: [#124](https://github.com/debpalash/VoiceStudio/issues/124).
+Tracking issue: [#124](https://github.com/debpalash/arckhe-voicestudio/issues/124).
 
 ## Hugging Face token (optional but recommended)
 

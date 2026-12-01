@@ -20,7 +20,7 @@ HARNESS = r'''
 param([string]$ScriptPath, [string]$Root, [string]$Elevated, [string]$Apply, [string]$Remove)
 $ErrorActionPreference = 'Stop'
 $global:caseRoot = $Root
-$global:candidate = Join-Path $Root 'shared/VoiceStudio/Uninstall VoiceStudio.exe'
+$global:candidate = Join-Path $Root 'shared/arckhe-voicestudio/Uninstall VoiceStudio.exe'
 function Get-ItemProperty {
   [CmdletBinding()] param([string[]]$Path)
   [pscustomobject]@{
