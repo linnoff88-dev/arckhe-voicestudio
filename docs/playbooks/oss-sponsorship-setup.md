@@ -9,7 +9,7 @@
 
 1. **Sponsorship is a thank-you, not a paywall.** The software stays fully
    free and the same license. Tiers buy *visibility and gratitude*
-   (logo placement), never gated features. Say this out loud in `SPONSORS.md`
+   (logo placement), never gated features. Say this out loud in `https://linnoff88-dev.github.io/arckhe-voicestudio/`
    — it's what keeps the community's trust and separates you from a freemium
    bait-and-switch.
 2. **Tell the honest funding story.** People sponsor a *reason*, not a tip
@@ -35,15 +35,15 @@ A complete system is six files. Placements form a natural ladder — each tier
 adds one more surface:
 
 ```
-SPONSORS.md                          ← the home: why, tiers, how-to, roster, asset rules
-README.md  (## Sponsors subsection)  ← logo slots + "your logo here" + link to SPONSORS.md
+https://linnoff88-dev.github.io/arckhe-voicestudio/                          ← the home: why, tiers, how-to, roster, asset rules
+README.md  (## Sponsors subsection)  ← logo slots + "your logo here" + link to https://linnoff88-dev.github.io/arckhe-voicestudio/
 .github/FUNDING.yml                  ← GitHub's native "Sponsor" button (Ko-fi / custom links)
 .github/ISSUE_TEMPLATE/sponsor.yml   ← the "Sponsorship inquiry" issue FORM (structured fields)
 frontend/.../config/sponsors.js      ← in-app single source of truth (empty array + contact URLs)
 frontend/.../SupportPage + footer    ← in-app logo grid, "Become a sponsor" CTA, footer link
 ```
 
-### 1. `SPONSORS.md` — the home
+### 1. `https://linnoff88-dev.github.io/arckhe-voicestudio/` — the home
 
 Sections, in order: **Why sponsor** (the honest funding story + "where your
 money goes"), **Tiers** (a table — placements as benefits, cumulative),
@@ -55,8 +55,8 @@ Tier ladder that maps to real surfaces:
 
 | Tier | Placement added |
 |------|-----------------|
-| Backer | name/handle in `SPONSORS.md` |
-| Bronze | + small logo in `SPONSORS.md` and the README Sponsors section |
+| Backer | name/handle in `https://linnoff88-dev.github.io/arckhe-voicestudio/` |
+| Bronze | + small logo in `https://linnoff88-dev.github.io/arckhe-voicestudio/` and the README Sponsors section |
 | Silver | + logo in the README and the in-app Sponsors page |
 | Gold | + prominent logo slot on the project website/landing |
 
@@ -69,7 +69,7 @@ default the contact to the GitHub issue form.
 ### 2. README `## Sponsors` subsection
 
 A short pitch, a logo-slot placeholder (`**Your logo here** — [become a
-sponsor](SPONSORS.md)`), and a link to `SPONSORS.md`. Wrap the logo area in
+sponsor](https://linnoff88-dev.github.io/arckhe-voicestudio/)`), and a link to `https://linnoff88-dev.github.io/arckhe-voicestudio/`. Wrap the logo area in
 `<!-- SPONSORS:START -->` / `<!-- SPONSORS:END -->` markers so a future script
 can auto-render logos from the config. Add a `Sponsors` entry to the top nav.
 
@@ -77,13 +77,13 @@ can auto-render logos from the config. Add a `Sponsors` entry to the top nav.
 
 Turns on GitHub's native "Sponsor" button. Only list platforms you're
 actually on — don't add `github: [you]` unless GitHub Sponsors is set up.
-Ko-fi + a `custom:` list (PayPal, the SPONSORS.md link) is a fine start:
+Ko-fi + a `custom:` list (PayPal, the https://linnoff88-dev.github.io/arckhe-voicestudio/ link) is a fine start:
 
 ```yaml
 ko_fi: yourhandle
 custom:
   - "https://paypal.me/you"
-  - "https://github.com/you/repo/blob/main/SPONSORS.md"
+  - "https://github.com/you/repo/blob/main/https://linnoff88-dev.github.io/arckhe-voicestudio/"
 ```
 
 ### 4. `.github/ISSUE_TEMPLATE/sponsor.yml` — the inquiry form
@@ -106,11 +106,11 @@ export const SPONSOR_TIERS = ['platinum', 'gold', 'silver', 'bronze'];  // displ
 export const SPONSOR_CONTACT = {
   githubIssue: `${REPO}/issues/new?template=sponsor.yml`,  // the template route (see gotcha)
   kofi: KOFI_URL,
-  docsUrl: `${REPO}/blob/main/SPONSORS.md`,
+  docsUrl: `${REPO}/blob/main/https://linnoff88-dev.github.io/arckhe-voicestudio/`,
 };
 ```
 
-Adding a sponsor = one PR touching this array **and** `SPONSORS.md` (keep them
+Adding a sponsor = one PR touching this array **and** `https://linnoff88-dev.github.io/arckhe-voicestudio/` (keep them
 in lockstep; a test can assert they match).
 
 ### 6. In-app surface — Support page section + footer link
@@ -120,14 +120,14 @@ in lockstep; a test can assert they match).
   first to sponsor — your logo here" + an outlined slot) while the array is
   empty, a **"Become a sponsor"** button opening `SPONSOR_CONTACT.githubIssue`
   via the app's external-open helper (Tauri-safe), and a one-line explainer of
-  what sponsors get, linking to `SPONSORS.md`.
+  what sponsors get, linking to `https://linnoff88-dev.github.io/arckhe-voicestudio/`.
 - A **compact footer link/icon** that opens that section. Keep it small and
   uniform with the other footer icons.
 - Logos: lazy-loaded, max-height capped, `aria-label`ed, `rel="noreferrer"`.
 
 ## How to replicate on another project (checklist)
 
-1. Copy `SPONSORS.md`, `.github/FUNDING.yml`, `.github/ISSUE_TEMPLATE/sponsor.yml`.
+1. Copy `https://linnoff88-dev.github.io/arckhe-voicestudio/`, `.github/FUNDING.yml`, `.github/ISSUE_TEMPLATE/sponsor.yml`.
    Find-and-replace the repo slug, handle, and funding URLs. Write your own
    honest funding story + "where your money goes".
 2. Add the README `## Sponsors` subsection with the `SPONSORS:START/END`
@@ -142,7 +142,7 @@ in lockstep; a test can assert they match).
    throttled, opt-out-able "support us" nudge shown only after a real success,
    never more than rarely. That's a separate component; see the donation-
    moments implementation.
-6. Add a test that `sponsors.js` and `SPONSORS.md` list the same sponsors, so
+6. Add a test that `sponsors.js` and `https://linnoff88-dev.github.io/arckhe-voicestudio/` list the same sponsors, so
    they can't drift.
 
 ## What NOT to do
@@ -158,7 +158,7 @@ in lockstep; a test can assert they match).
 
 ---
 
-*Provenance: this is the system shipped in VoiceStudio — `SPONSORS.md`,
+*Provenance: this is the system shipped in VoiceStudio — `https://linnoff88-dev.github.io/arckhe-voicestudio/`,
 the README Sponsors section, `.github/FUNDING.yml`, `.github/ISSUE_TEMPLATE/
 sponsor.yml`, `frontend/src/config/sponsors.js`, the Support-page Sponsors
 section, and the footer link. Copy them and adapt.*

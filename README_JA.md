@@ -124,7 +124,7 @@ bun run dev
 | セットアップのヘルプ | [トラブルシューティング](docs/install/troubleshooting.md) · [モデルのダウンロード](docs/downloading-models.md) |
 | モデルと音質 | [エンジンガイド](docs/engines/README.md) · [ベンチマーク](docs/benchmarks.md) |
 | 連携 | [ローカル API](docs/speech-platform.md) · [MCP](docs/mcp.md) · [サンプル](examples/README.md) |
-| 開発 | [コントリビューション](.github/CONTRIBUTING.md) · [Electron](electron/README.md) · [変更履歴](CHANGELOG.md) |
+| 開発 | [コントリビューション](https://linnoff88-dev.github.io/arckhe-voicestudio/) · [Electron](electron/README.md) · [変更履歴](CHANGELOG.md) |
 
 エージェントスキル：`npx skills add debpalash/VoiceStudio` — 音声ワークフローには **voicestudio**、リポジトリのメンテナンスには **voicestudio-maintainer** を選択してください。
 

@@ -172,5 +172,5 @@ Setup questions get answered in
 [Discord](https://discord.gg/bzQavDfVV9) (usually within hours), bugs
 go to
 [GitHub Issues](https://github.com/debpalash/arckhe-voicestudio/issues)
-— see [SUPPORT.md](../../.github/SUPPORT.md) for what to include. Welcome
+— see [SUPPORT.md](https://linnoff88-dev.github.io/arckhe-voicestudio/) for what to include. Welcome
 over.

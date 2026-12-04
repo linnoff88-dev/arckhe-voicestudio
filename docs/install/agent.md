@@ -17,7 +17,7 @@ points here. Complete the setup, not just a plan.
 1. **Load context.** Read the install guide for this OS ([macOS](macos.md) ·
    [Windows](windows.md) · [Linux](linux.md); [Docker](docker.md) is a headless backend, not the desktop app),
    [performance](../performance.md) and
-   [`skills/arckhe-voicestudio/SKILL.md`](../../skills/arckhe-voicestudio/SKILL.md). If your agent
+   [`skills/arckhe-voicestudio/SKILL.md`](https://linnoff88-dev.github.io/arckhe-voicestudio/). If your agent
    supports skills, install it with `npx skills add debpalash/VoiceStudio`.
 2. **Inspect the device.** OS, CPU architecture, GPU, RAM/VRAM, free disk, and any
    existing VoiceStudio install, backend or downloaded models.

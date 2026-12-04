@@ -29,7 +29,7 @@ other inquiries contact `hi@voicestudio.sh`.
 
 Contributors license their contributions to Yupcha Softwares Private Limited,
 the company that maintains VoiceStudio, under the
-[Contributor License Agreement](.github/CLA-1.0.md). While a contribution is
+[Contributor License Agreement](https://linnoff88-dev.github.io/arckhe-voicestudio/). While a contribution is
 in the public repository, it stays available there under the AGPL-3.0 or
 another OSI-approved licence (CLA section 4).
 

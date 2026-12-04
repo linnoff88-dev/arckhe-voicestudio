@@ -184,7 +184,7 @@ Props: `tone` ( `neutral` | `brand` | `success` | `warn` | `danger` | `info` | `
 
 ## Tokens
 
-Every design decision is a token in [`tokens.css`](./tokens.css). Colour, spacing, radius, type scale, motion, z-index. Use them.
+Every design decision is a token in [`tokens.css`](https://linnoff88-dev.github.io/arckhe-voicestudio/). Colour, spacing, radius, type scale, motion, z-index. Use them.
 
 ```css
 /* GOOD */

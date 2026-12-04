@@ -1,6 +1,6 @@
 # VoiceStudio
 
-[![VoiceStudio — tu voz local](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-voicestudio/guia/es/)
+[![VoiceStudio — tu voz local](https://linnoff88-dev.github.io/arckhe-voicestudio/guia/)](https://linnoff88-dev.github.io/arckhe-voicestudio/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

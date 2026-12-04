@@ -1,6 +1,6 @@
 # VoiceStudio compatibility entry
 
-The current cross-agent package is [voicestudio](../../../../skills/arckhe-voicestudio/SKILL.md).
+The current cross-agent package is [voicestudio](https://linnoff88-dev.github.io/arckhe-voicestudio/).
 For new installations use `npx skills add debpalash/VoiceStudio --skill voicestudio`.
 
 Use the running backend at the user's configured address (default

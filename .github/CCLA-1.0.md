@@ -3,7 +3,7 @@
 This Agreement lets an organisation license the Contributions its employees
 and contractors make to VoiceStudio. It does not transfer the organisation's
 copyright. Each covered individual also signs the
-[Individual Contributor License Agreement 1.0](CLA-1.0.md) (the "Individual
+[Individual Contributor License Agreement 1.0](https://linnoff88-dev.github.io/arckhe-voicestudio/) (the "Individual
 Agreement") on their first pull request.
 
 This text is fixed. A later version will have a new version number and file,

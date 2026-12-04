@@ -126,7 +126,7 @@ use any Contribution.
 
 If You contribute as part of Your work for an employer or other organisation,
 ask that organisation to sign the
-[Corporate Contributor License Agreement](CCLA-1.0.md) before You submit the
+[Corporate Contributor License Agreement](https://linnoff88-dev.github.io/arckhe-voicestudio/) before You submit the
 Contribution. You still sign this Agreement yourself.
 
 ## 9. Governing law

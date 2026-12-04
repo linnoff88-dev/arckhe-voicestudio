@@ -7,7 +7,7 @@
 | [Discord](https://discord.gg/bzQavDfVV9) — `#help` | Setup problems, quick questions, sharing results |
 | [GitHub Issues](https://github.com/debpalash/arckhe-voicestudio/issues) | Bugs and feature requests — use the templates; attach the diagnostic bundle (Settings → About → "Save diagnostic bundle") |
 | [GitHub Discussions](https://github.com/debpalash/arckhe-voicestudio/discussions) | Design questions, ideas, show & tell |
-| Security issues | **Never a public issue** — see [SECURITY.md](SECURITY.md) for private reporting |
+| Security issues | **Never a public issue** — see [https://linnoff88-dev.github.io/arckhe-voicestudio/](https://linnoff88-dev.github.io/arckhe-voicestudio/) for private reporting |
 
 ## Uninstalling / removing all data
 
