@@ -1,14 +1,1 @@
-.glossary-content { min-width: 0; }
-.glossary-purpose, .glossary-empty { margin: 0 0 10px; color: var(--chrome-fg-muted); font-size: 12px; line-height: 1.5; }
-.glossary-empty { color: var(--chrome-fg-dim); }
-.glossary-table-scroll { max-height: 28vh; overflow: auto; margin-bottom: 12px; }
-.glossary-table-scroll table { min-width: 440px; }
-.glossary-add-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; align-items: end; }
-.glossary-add-form label { display: grid; gap: 5px; min-width: 0; color: var(--chrome-fg-muted); font-size: 12px; }
-.glossary-add-form input { width: 100%; min-width: 0; min-height: 36px; font-size: 13px; }
-.glossary-add-form > button { justify-self: end; min-height: 36px; padding-inline: 12px; }
-.glossary-panel { container-type: inline-size; }
-@container (max-width: 340px) {
-  .glossary-add-form { grid-template-columns: minmax(0, 1fr); }
-  .glossary-add-form > button { justify-self: stretch; }
-}
+.glossary-content{min-width:0}.glossary-empty,.glossary-purpose{color:var(--chrome-fg-muted);font-size:12px;line-height:1.5;margin:0 0 10px}.glossary-empty{color:var(--chrome-fg-dim)}.glossary-table-scroll{margin-bottom:12px;max-height:28vh;overflow:auto}.glossary-table-scroll table{min-width:440px}.glossary-add-form{align-items:end;display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}.glossary-add-form label{color:var(--chrome-fg-muted);display:grid;font-size:12px;gap:5px;min-width:0}.glossary-add-form input{font-size:13px;min-height:36px;min-width:0;width:100%}.glossary-add-form>button{justify-self:end;min-height:36px;padding-inline:12px}.glossary-panel{container-type:inline-size}@container (max-width: 340px){.glossary-add-form{grid-template-columns:minmax(0,1fr)}.glossary-add-form>button{justify-self:stretch}}
