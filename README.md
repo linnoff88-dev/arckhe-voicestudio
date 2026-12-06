@@ -16,7 +16,7 @@ Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckh
 
 ## Origem e licença
 
-Este repositório é um **espelho** de [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio), mantido pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-voicestudio) com o guia em português, inglês e espanhol. Todo o código é do projeto original, sob a licença **AGPL-3.0** ([LICENSE](LICENSE), [LICENSE-NOTICE.md](LICENSE-NOTICE.md)). Os modelos de voz têm licenças próprias. Clone vozes só com permissão de quem fala.
+Este repositório é um **espelho** de [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio), mantido pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-voicestudio/) com o guia em português, inglês e espanhol. Todo o código é do projeto original, sob a licença **AGPL-3.0** ([LICENSE](LICENSE), [LICENSE-NOTICE.md](LICENSE-NOTICE.md)). Os modelos de voz têm licenças próprias. Clone vozes só com permissão de quem fala.
 
 - README original (inglês): [README.upstream.md](README.upstream.md)
 - Documentação oficial: [docs/](docs/)
