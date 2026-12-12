@@ -8,7 +8,7 @@ set -euo pipefail
 
 SITE_URL="https://github.com/debpalash/VoiceStudio"
 SITE_NAME="VoiceStudio"
-SITE_DESC="Open-source ElevenLabs alternative — cARCKHÉtic audio dubbing, voice cloning and TTS in 646 languages"
+SITE_DESC="Open-source ElevenLabs alternative — cinematic audio dubbing, voice cloning and TTS in 646 languages"
 RSS_URL="https://github.com/debpalash/arckhe-VoiceStudio/releases.atom"
 GITHUB_USER="debpalash"
 REPO_NAME="VoiceStudio"
