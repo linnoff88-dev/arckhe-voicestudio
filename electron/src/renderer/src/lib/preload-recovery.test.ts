@@ -19,7 +19,7 @@ function harness() {
       healthy = callback;
     },
   });
-  return { target, reload, mARCKHEalthy: () => healthy?.() };
+  return { target, reload, markHealthy: () => healthy?.() };
 }
 
 describe('preload recovery', () => {
@@ -37,9 +37,9 @@ describe('preload recovery', () => {
   });
 
   it('allows recovery again after the reloaded app stays healthy', () => {
-    const { target, reload, mARCKHEalthy } = harness();
+    const { target, reload, markHealthy } = harness();
     target.dispatchEvent(new Event('vite:preloadError', { cancelable: true }));
-    mARCKHEalthy();
+    markHealthy();
     target.dispatchEvent(new Event('vite:preloadError', { cancelable: true }));
     expect(reload).toHaveBeenCalledTimes(2);
   });

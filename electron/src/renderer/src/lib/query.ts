@@ -4,7 +4,7 @@ import { ApiError } from '@/lib/api/client';
 function retryQuery(failureCount: number, error: unknown): boolean {
   // The native supervisor owns reconnects. Retrying every mounted query while
   // its proxy is unavailable only duplicates 502/503 traffic and console noise;
-  // onlARCKHÉnager resumes them once the backend reports ready again.
+  // onlineManager resumes them once the backend reports ready again.
   if (error instanceof ApiError && [0, 502, 503].includes(error.status)) return false;
   return failureCount < 1;
 }
