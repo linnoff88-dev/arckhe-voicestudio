@@ -43,13 +43,17 @@
 name: Docker (GHCR)
 
 on:
-  # Manual desde 2026-12-14: este repo e' um espelho; o GITHUB_TOKEN so' tem
-  # write no proprio namespace (linnoff88-dev), nunca no GHCR upstream
-  # ghcr.io/debpalash/*, entao' os gatilhos automaticos (push/release) nao
-  # publicam nada util. O passo build:web do Dockerfile tambem' esta'
-  # quebrado de antes (resolve de / em electron/src/renderer/index.html).
-  # Mantido workflow_dispatch para builds ad-hoc (:sha-) sob o namespace
-  # adaptado, se um dia houver interesse.
+  # Coordenadas GHCR upstream (debpalash/*) sao fixadas por
+  # tests/test_published_image_path_is_pinned.py e test_docker_workflow.py;
+  # os gatilhos push/release sao exigidos por test_docker_workflow.py
+  # (imagens de release so' publicam apos release publicada). Num fork o
+  # GITHUB_TOKEN nao escreve em ghcr.io/debpalash/*, entao a publicacao
+  # efetiva fica no dispatch ad-hoc; os gatilhos automaticos sao mantidos
+  # por contrato de teste.
+  push:
+    branches: [main]
+  release:
+    types: [published]
   workflow_dispatch:
     inputs:
       backfill_release:
