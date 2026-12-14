@@ -134,12 +134,23 @@ jobs:
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@8d2750c68a42422c14e847fe6c8ac0403b4cbd6f # v3.12.0
 
+      # The target registry ghcr.io/debpalash/* is the UPSTREAM namespace. A
+      # fork's GITHUB_TOKEN cannot write there, so on any fork the push is
+      # denied (permission_denied) and the run fails. Only push when this repo
+      # is debpalash/ itself (its own GITHUB_TOKEN has write) or a dedicated
+      # GHCR_PUSH_TOKEN is provided; otherwise build+cache only, so the run
+      # still passes on a fork.
+      - name: Resolve GHCR push capability
+        id: ghcrpush
+        run: echo "enabled=${{ secrets.GHCR_PUSH_TOKEN != '' || github.repository_owner == 'debpalash' }}" >> "$GITHUB_OUTPUT"
+
       - name: Log in to GHCR
+        if: steps.ghcrpush.outputs.enabled == 'true'
         uses: docker/login-action@c94ce9fb468520275223c153574b00df6fe4bcc9 # v3.7.0
         with:
           registry: ${{ env.REGISTRY }}
           username: ${{ github.actor }}
-          password: ${{ secrets.GITHUB_TOKEN }}
+          password: ${{ secrets.GHCR_PUSH_TOKEN || secrets.GITHUB_TOKEN }}
 
       # Docker Hub login — only when the secret is present, so forks / runs
       # without the credential still publish to GHCR.
@@ -190,7 +201,7 @@ jobs:
         with:
           context: .
           file: deploy/Dockerfile
-          push: true
+          push: ${{ steps.ghcrpush.outputs.enabled }}
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
           cache-from: type=gha
@@ -200,7 +211,7 @@ jobs:
       # coordinate. The explicit ref is validated against package.json before
       # the freshly built sha tag is promoted in both registries.
       - name: Backfill canonical GHCR release tags
-        if: inputs.backfill_release
+        if: inputs.backfill_release && steps.ghcrpush.outputs.enabled == 'true'
         shell: bash
         env:
           DOCKERHUB_ENABLED: ${{ steps.dockerhub.outputs.enabled }}
@@ -300,12 +311,19 @@ jobs:
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@8d2750c68a42422c14e847fe6c8ac0403b4cbd6f # v3.12.0
 
+      # Same capability gate as the CUDA job: a fork cannot push to the
+      # upstream ghcr.io/debpalash/* namespace, so build only there.
+      - name: Resolve GHCR push capability
+        id: ghcrpush
+        run: echo "enabled=${{ secrets.GHCR_PUSH_TOKEN != '' || github.repository_owner == 'debpalash' }}" >> "$GITHUB_OUTPUT"
+
       - name: Log in to GHCR
+        if: steps.ghcrpush.outputs.enabled == 'true'
         uses: docker/login-action@c94ce9fb468520275223c153574b00df6fe4bcc9 # v3.7.0
         with:
           registry: ${{ env.REGISTRY }}
           username: ${{ github.actor }}
-          password: ${{ secrets.GITHUB_TOKEN }}
+          password: ${{ secrets.GHCR_PUSH_TOKEN || secrets.GITHUB_TOKEN }}
 
       # Same Docker Hub gating as the CUDA job: push there only when the
       # secret exists, so forks still publish to GHCR.
@@ -354,13 +372,13 @@ jobs:
           build-args: |
             BASE_IMAGE=rocm/pytorch:rocm7.2.4_ubuntu24.04_py3.12_pytorch_release_2.8.0
             GPU_FLAVOR=rocm
-          push: true
+          push: ${{ steps.ghcrpush.outputs.enabled }}
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
           cache-from: type=gha
 
       - name: Backfill canonical GHCR release tags (ROCm)
-        if: inputs.backfill_release
+        if: inputs.backfill_release && steps.ghcrpush.outputs.enabled == 'true'
         shell: bash
         env:
           DOCKERHUB_ENABLED: ${{ steps.dockerhub.outputs.enabled }}
