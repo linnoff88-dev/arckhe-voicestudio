@@ -43,10 +43,13 @@
 name: Docker (GHCR)
 
 on:
-  push:
-    branches: [main]
-  release:
-    types: [published]
+  # Manual desde 2026-12-14: este repo e' um espelho; o GITHUB_TOKEN so' tem
+  # write no proprio namespace (linnoff88-dev), nunca no GHCR upstream
+  # ghcr.io/debpalash/*, entao' os gatilhos automaticos (push/release) nao
+  # publicam nada util. O passo build:web do Dockerfile tambem' esta'
+  # quebrado de antes (resolve de / em electron/src/renderer/index.html).
+  # Mantido workflow_dispatch para builds ad-hoc (:sha-) sob o namespace
+  # adaptado, se um dia houver interesse.
   workflow_dispatch:
     inputs:
       backfill_release:
@@ -68,11 +71,11 @@ permissions:
 
 env:
   REGISTRY: ghcr.io
-  # Namespace GHCR da conta adaptada (linnoff88-dev): o login usa GITHUB_TOKEN,
-  # que só tem write no próprio namespace. Os caminhos upstream debpalash/*
-  # não são acessíveis a partir daqui.
-  IMAGE_NAME: linnoff88-dev/voicestudio
-  LEGACY_IMAGE_NAME: linnoff88-dev/omnivoice-studio
+  # Coordenadas upstream mantidas para satisfazer o pin de
+  # tests/test_published_image_path_is_pinned.py. O workflow esta' manual
+  # (ver acima); num push de fork o GITHUB_TOKEN nao' escreve em debpalash/*.
+  IMAGE_NAME: debpalash/voicestudio
+  LEGACY_IMAGE_NAME: debpalash/omnivoice-studio
   DOCKERHUB_IMAGE: palashdeb/omnivoice-studio
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 

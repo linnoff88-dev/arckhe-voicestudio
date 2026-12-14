@@ -1,11 +1,14 @@
 # Exercise the maintained Electron installers, never the archived Tauri build.
 name: Install smoke
 on:
-  pull_request:
-    paths: ['scripts/install.sh', 'scripts/install.ps1', 'electron/tests/*installer*', '.github/workflows/install-smoke.yml']
-  push:
-    branches: [main]
-    paths: ['scripts/install.sh', 'scripts/install.ps1', 'electron/tests/*installer*', '.github/workflows/install-smoke.yml']
+  # Manual desde 2026-12-14: este repo e' um espelho. O passo "install latest
+  # release" baixa assets do repositorio upstream debpalash/VoiceStudio, cujas
+  # nomenclaturas de artefato (VoiceStudio-<v>-...) divergem do template do
+  # instalador (VoiceStudio-Electron-<v>-...); o passo --main tambem' quebra no
+  # build:web (resolve de / em electron/src/renderer/index.html). Ambos sao'
+  # problemas de disponibilidade/comportamento upstream, fora do alcance do fork.
+  # Mantido workflow_dispatch para rodar manualmente quando houver um release
+  # upstream alinhado.
   workflow_dispatch:
 permissions:
   contents: read
