@@ -77,7 +77,7 @@ describe('LLMSkillsPanel', () => {
   it('renders every skill with its localized name and ready badge', async () => {
     global.fetch = mockFetch(routes);
     render(<LLMSkillsPanel />);
-    expect(await screen.findByText('CINEMAtic & Autofit translation')).toBeInTheDocument();
+    expect(await screen.findByText('Cinematic & Autofit translation')).toBeInTheDocument();
     expect(screen.getByText('Dictation cleanup')).toBeInTheDocument();
     expect(screen.getByTestId('llm-skill-ready-slot_fitting')).toBeInTheDocument();
     // local providers are tagged in the routing options
@@ -126,7 +126,7 @@ describe('LLMSkillsPanel', () => {
     render(<LLMSkillsPanel />);
     const select = await screen.findByTestId('llm-skill-provider-cinematic_translation');
     // Announced as "Provider for <skill>" — not an unlabeled combobox.
-    expect(select).toHaveAccessibleName('Provider for CINEMAtic & Autofit translation');
+    expect(select).toHaveAccessibleName('Provider for Cinematic & Autofit translation');
   });
 
   it('shows the needs-setup badge + LLM Providers link when no provider resolves', async () => {

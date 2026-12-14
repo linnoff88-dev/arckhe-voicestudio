@@ -19,7 +19,7 @@ if (!fs.existsSync(OUTPUT_DIR)) {
 }
 
 async function run() {
-  console.log('🎬 Starting CINEMAtic Promo Recording...');
+  console.log('🎬 Starting Cinematic Promo Recording...');
 
   const browser = await chromium.launch({
     headless: false,
@@ -83,7 +83,7 @@ async function run() {
     console.log('⏳ Waiting for dubbing workspace to render...');
     await wait(3500);
 
-    // 🎥 CINEMAtic Zoom on the Video Player
+    // 🎥 Cinematic Zoom on the Video Player
     console.log('📍 Zooming on Video Playback...');
     // Assuming video is roughly in the top left/center of the main view
     await cinematicZoom('.video-player-container', 1.4, 20, 30);

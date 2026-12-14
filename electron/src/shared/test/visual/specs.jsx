@@ -774,9 +774,9 @@ export const SPECS = {
         />
         <SettingRow
           icon={Sparkles}
-          title="CINEMAtic dubbing"
+          title="Cinematic dubbing"
           subtitle="Use the LLM rewrite pass for natural phrasing."
-          control={<SettingsToggle checked={false} onChange={() => {}} aria-label="CINEMAtic" />}
+          control={<SettingsToggle checked={false} onChange={() => {}} aria-label="Cinematic" />}
         />
         <SettingRow title="App version" control="0.3.8" mono />
       </Panel>
