@@ -16,7 +16,7 @@ jobs:
           touch _site/.nojekyll
           printf '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=guia/"><a href="guia/">VoiceStudio — guia</a>\n' > _site/index.html
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with: { path: '_site' }
       - id: deployment
         uses: actions/deploy-pages@v4
