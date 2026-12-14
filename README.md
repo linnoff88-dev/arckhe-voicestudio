@@ -1,5 +1,7 @@
 # VoiceStudio
 
+<img src="docs/logo.png" alt="VoiceStudio" width="88" />
+
 [![VoiceStudio — sua voz local](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-voicestudio/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
@@ -29,6 +31,18 @@ Este repositório é um **espelho** de [debpalash/VoiceStudio](https://github.co
 curl -fsSL https://voicestudio.sh/install | sh
 
 # código-fonte (também Linux ARM64)
-git clone https://github.com/linnoff88-dev/VoiceStudio.git
-cd VoiceStudio && bun install && bun run setup:api && bun run dev
+git clone https://github.com/linnoff88-dev/arckhe-voicestudio.git
+cd arckhe-voicestudio && bun install && bun run setup:api && bun run dev
 ```
+
+## Motores e recursos
+
+Comece pelo **VoiceStudio** (default, powered by k2-fsa/OmniVoice) ou escolha outro motor. [Catálogo de recursos e motores](docs/feature-catalog.md).
+
+## Agentes e habilidades
+
+Para agentes de código (Claude, Cursor, ...), instale as habilidades canônicas do projeto: `npx skills add debpalash/VoiceStudio`.
+
+## Comunidade
+
+Discord: https://discord.gg/bzQavDfVV9

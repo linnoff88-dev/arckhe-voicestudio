@@ -29,6 +29,6 @@ Este repositorio es un **espejo** de [debpalash/VoiceStudio](https://github.com/
 curl -fsSL https://voicestudio.sh/install | sh
 
 # desde el código fuente (también Linux ARM64)
-git clone https://github.com/linnoff88-dev/VoiceStudio.git
-cd VoiceStudio && bun install && bun run setup:api && bun run dev
+git clone https://github.com/linnoff88-dev/arckhe-voicestudio.git
+cd arckhe-voicestudio && bun install && bun run setup:api && bun run dev
 ```

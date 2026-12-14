@@ -376,7 +376,7 @@ Append (the file already uses `reqwest`/`serde` for `check_update`; reuse the sa
 use serde::Serialize;
 
 const RELEASES_API: &str =
-    "https://api.github.com/repos/debpalash/arckhe-voicestudio/releases?per_page=30";
+    "https://api.github.com/repos/debpalash/VoiceStudio/releases?per_page=30";
 
 #[derive(Serialize)]
 pub struct ReleaseInfo {

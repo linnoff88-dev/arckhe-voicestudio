@@ -29,8 +29,8 @@ def test_backend_self_url(monkeypatch, env, expected):
     ({"OMNIVOICE_HOST": "10.0.0.2", "OMNIVOICE_PORT": "3912"}, "http://10.0.0.2:3912"),
     # A remote backend behind a TLS proxy with a path prefix (exported by the
     # Integrations → Model Context Protocol card) keeps scheme and prefix.
-    ({"OMNIVOICE_URL": "https://gpu.example/arckhe-voicestudio/", "OMNIVOICE_PORT": "1"},
-     "https://gpu.example/voicestudio"),
+    ({"OMNIVOICE_URL": "https://gpu.example/VoiceStudio/", "OMNIVOICE_PORT": "1"},
+     "https://gpu.example/VoiceStudio"),
 ])
 def test_mcp_shim_targets_the_configured_backend(monkeypatch, env, expected):
     from mcp_shim.__main__ import _base_url
