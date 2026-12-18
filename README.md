@@ -2,7 +2,7 @@
 
 <img src="docs/logo.png" alt="VoiceStudio" width="88" />
 
-[![VoiceStudio — sua voz local](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-voicestudio/)
+[![VoiceStudio — sua voz local](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-voicestudio/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,13 +12,13 @@ O VoiceStudio é um programa gratuito e de código aberto que faz no seu computa
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-voicestudio/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-voicestudio/guia/**
 
 🎬 Vídeo: https://www.youtube.com/shorts/RlPeasc5dUw
 
 ## Origem e licença
 
-Este repositório é um **espelho** de [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio), mantido pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-voicestudio/) com o guia em português, inglês e espanhol. Todo o código é do projeto original, sob a licença **AGPL-3.0** ([LICENSE](LICENSE), [LICENSE-NOTICE.md](LICENSE-NOTICE.md)). Os modelos de voz têm licenças próprias. Clone vozes só com permissão de quem fala.
+Este repositório é um **espelho** de [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio), mantido pelo [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-voicestudio/guia/) com o guia em português, inglês e espanhol. Todo o código é do projeto original, sob a licença **AGPL-3.0** ([LICENSE](LICENSE), [LICENSE-NOTICE.md](LICENSE-NOTICE.md)). Os modelos de voz têm licenças próprias. Clone vozes só com permissão de quem fala.
 
 - README original (inglês): [README.upstream.md](README.upstream.md)
 - Documentação oficial: [docs/](docs/)
